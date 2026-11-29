@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourists</title>
+    <link rel="icon" href="favicon.png">
+</head>
+<body style="font-family: Georgia, 'Times New Roman', serif; margin: 0; padding: 0; 
+             background: linear-gradient(to right, #a8e6cf, #dcedc1);">
+
+  <div style="text-align: center; padding: 20px; background: rgba(255,255,255,0.85); 
+              box-shadow: 0px 4px 12px rgba(0,0,0,0.2); border-radius: 15px; margin: 20px;">
+      
+    <h1 style="font-size: 48px; margin-bottom: 10px;">Tourist Spots of Sogod</h1>
+    <h4 style="margin-bottom: 30px;">Click on an image to explore each destination</h4>
+
+    <!-- Grid container for images -->
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); 
+                gap: 30px; justify-items: center; margin-bottom: 40px;">
+
+      <!-- Bendicar Farm -->
+      <div style="text-align: center;">
+        <img src="bendicar_farm.jpg" alt="Bendicar Farm" width="400" height="300" usemap="#bendicarmap"
+             style="border-radius: 12px; box-shadow: 0px 4px 12px rgba(0,0,0,0.3); transition: transform 0.3s; cursor: pointer;" onmouseover="this.style.transform='scale(1.05)'" 
+             onmouseout="this.style.transform='scale(1)'">
+
+        <map name="bendicarmap">
+          <area shape="rect" coords="0,0,250,200" href="BENDICAR.html" alt="Bendicar Farm" title="Bendicar Farm">
+        </map>
+        <p style="font-family: Georgia, 'Times New Roman', Times, serif;margin-top: 20px; font-weight: bold; color: forestgreen; font-size: 25px;">Bendicar Farm</p>
+
+      </div>
+
+      <!-- La Caridad Farm -->
+      <div style="text-align: center;">
+        <img src="la_caridad_farm.jpg" alt="La Caridad Farm" width="400" height="300" usemap="#lacaridadmap"
+             style="border-radius: 12px; box-shadow: 0px 4px 12px rgba(0,0,0,0.3); transition: transform 0.3s; cursor: pointer;" title="La Caridad Farm" onmouseover="this.style.transform='scale(1.05)'" 
+             onmouseout="this.style.transform='scale(1)'">
+
+        <map name="lacaridadmap">
+          <area shape="rect" coords="0,0,250,200" href="LA CARIDAD.html" alt="La Caridad Farm">
+        </map>
+        <p style="font-family: Georgia, 'Times New Roman', Times, serif; margin-top: 8px;font-weight: bold; color: forestgreen; font-size: 25px;">La Caridad Farm</p>
+      </div>
+
+      <!-- Agas-Agas Bridge -->
+      <div style="text-align: center;">
+        <img src="Agas_Agas_Bridge.jpg" alt="Agas-Agas Bridge" width="400" height="300" usemap="#agas-agasmap"
+             style="border-radius: 12px; box-shadow: 0px 4px 12px rgba(0,0,0,0.3); transition: transform 0.3s; cursor: pointer;" onmouseover="this.style.transform='scale(1.05)'" 
+             onmouseout="this.style.transform='scale(1)'">
+
+        <map name="agas-agasmap">
+          <area shape="rect" coords="0,0,250,200" href="AGAS-AGAS.html" alt="Agas-Agas Bridge" title="Agas-Agas Bridge">
+        </map>
+        <p style="font-family: Georgia, 'Times New Roman', Times, serif; margin-top: 8px;font-weight: bold; color: forestgreen; font-size: 25px;">Agas-Agas Bridge</p>
+      </div>
+
+      <!-- Usay Lubi -->
+      <div style="text-align: center;">
+        <img src="Usay_Lubi.jpeg" alt="Usay Lubi Summit" width="400" height="300" usemap="#usaylubimap"
+             style="border-radius: 12px; box-shadow: 0px 4px 12px rgba(0,0,0,0.3); transition: transform 0.3s; cursor: pointer;" onmouseover="this.style.transform='scale(1.05)'" 
+             onmouseout="this.style.transform='scale(1)'">
+
+        <map name="usaylubimap">
+          <area shape="rect" coords="0,0,250,200" href="USAY_LUBI.html" alt="Usay Lubi Summit" title="Usay Lubi">
+        </map>
+        <p style="font-family:Georgia, 'Times New Roman', Times, serif;  margin-top: 8px;font-weight: bold; color: forestgreen; font-size: 25px;">Usay Lubi Summit</p>
+      </div>
+
+      <!-- Bonsai Garden -->
+      <div style="text-align: center;">
+        <img src="bonsai_garden.jpg" alt="Arriane's Bonsai Garden" width="400" height="300" usemap="#bonsaimap"
+             style="border-radius: 12px; box-shadow: 0px 4px 12px rgba(0,0,0,0.3); transition: transform 0.3s; cursor: pointer;" onmouseover="this.style.transform='scale(1.05)'" 
+             onmouseout="this.style.transform='scale(1)'">
+
+        <map name="bonsaimap">
+          <area shape="rect" coords="0,0,250,200" href="BONSAI.html" alt="Arriane's Bonsai Garden" title="Bonsai Garden">
+        </map>
+        <p style="font-family: Georgia, 'Times New Roman', Times, serif; margin-top: 8px; font-weight: bold; color: forestgreen; font-size: 25px;">Arriane's Bonsai Garden</p>
+      </div>
+    </div>
+
+    <!-- Back to Home Section-->
+  <div style="text-align:center; margin-top:15px;">
+    <a href="hometown.html" 
+    style="display:inline-block; 
+    background: url('home.png') no-repeat center center; 
+    width: 50px;
+    height: 48px;
+    color:green;
+    border-radius:10px; 
+    text-decoration:none;
+    box-shadow:2px 2px 8px rgba(232, 228, 228, 0.3);
+    transition:0.3s;"
+    onmouseover="this.style.transform='scale(1.05)'" 
+    onmouseout="this.style.transform='scale(1)'">
+    </a>
+  </div>
+  </div>
+
+
+</body>
+
+
+
+
+
+</body>
+</html>
